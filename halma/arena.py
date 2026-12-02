@@ -3,7 +3,7 @@ Headless AI-vs-AI benchmark runner for Halma.
 
 Run multiple self-play games to compare search settings (depth, pruning, time).
 Example:
-    python arena.py --games 3 --size 8 --time-limit 10 --depth-g 3 --depth-r 3
+    python -m halma.arena --games 3 --size 8 --time-limit 10 --depth-g 3 --depth-r 3
 
 Use --no-alpha-beta to turn pruning off for both, or set per-color flags.
 """
